@@ -45,6 +45,7 @@ In no particular order...
 * Read: [Engines of Reason](https://torpublishinggroup.com/engines-of-reason) by [Adrian Tchaikovsky][AT]
 * Read: [Terrible Worlds: Destinations](https://adriantchaikovsky.com/terrible-worlds-destinations.html) by [Adrian Tchaikovsky][AT]
 * Read: [Terrible Worlds: Revolutions](https://adriantchaikovsky.com/terrible-worlds-revolutions.html) by [Adrian Tchaikovsky][AT]
+* Reading: [In Ascension](https://atlantic-books.co.uk/book/in-ascension) by [Martin MacInnes][MMI]
 
 ### Non-fiction
 
@@ -1507,6 +1508,7 @@ I've tried to list them in reverse chronological order.
 [MEO]: https://www.meganokeefe.com/
 [ML]: https://openlibrary.org/authors/OL2736513A/Mur_Lafferty
 [MM]: https://openlibrary.org/authors/OL7905235A/Megha_Majumdar
+[MMI]: https://openlibrary.org/authors/OL7526597A/Martin_MacInnes
 [MRK]: https://openlibrary.org/authors/OL2676194A/Mary_Robinette_Kowal
 [MS]: https://openlibrary.org/authors/OL30337A
 [MW]: https://openlibrary.org/authors/OL221294A/Martha_Wells
