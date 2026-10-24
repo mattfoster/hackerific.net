@@ -37,6 +37,13 @@ In no particular order...
 * Rivers of London series by [Ben Aaronovitch][BA]
 * Bas-Lag series by [China Miéville][CM], plus Embassytown and the City and the City
 
+## October 2026
+
+### Fiction
+
+* Read: [Children of Memory](https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-memory/9781529087192) by [Adrian Tchaikovsky][AT]
+* Reading: [Children of Strife](https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-strife/9781035057788) by [Adrian Tchaikovsky][AT]
+
 ## September 2026
 
 ### Fiction
@@ -45,7 +52,7 @@ In no particular order...
 * Read: [Engines of Reason](https://torpublishinggroup.com/engines-of-reason) by [Adrian Tchaikovsky][AT]
 * Read: [Terrible Worlds: Destinations](https://adriantchaikovsky.com/terrible-worlds-destinations.html) by [Adrian Tchaikovsky][AT]
 * Read: [Terrible Worlds: Revolutions](https://adriantchaikovsky.com/terrible-worlds-revolutions.html) by [Adrian Tchaikovsky][AT]
-* Reading: [In Ascension](https://atlantic-books.co.uk/book/in-ascension) by [Martin MacInnes][MMI]
+* Read: [In Ascension](https://atlantic-books.co.uk/book/in-ascension) by [Martin MacInnes][MMI]
 
 ### Non-fiction
 
@@ -694,7 +701,6 @@ I've tried to list them in reverse chronological order.
 
 ### [Adrian Tchaikovsky][AT]
 
-* Children of Memory
 * Children of Time
 * Dogs of War
 * The Hungry Gods
