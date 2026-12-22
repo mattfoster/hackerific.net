@@ -37,6 +37,16 @@ In no particular order...
 * Rivers of London series by [Ben Aaronovitch][BA]
 * Bas-Lag series by [China Miéville][CM], plus Embassytown and the City and the City
 
+## November/December 2026
+
+### Fiction
+
+* Read: [D: Heavy Water](https://www.nealstephenson.com/d-heavy-water.html) by [Neal Stephenson][NS]
+* Read: [The End of Everything](https://serpentstail.com/work/the-end-of-everything) by [M. John Harrison][MJH]
+* Read: [Monsters of Ohio](https://torpublishinggroup.com/monsters-of-ohio) by [John Scalzi][JS]
+* Reading: [Queens of an Alien Sun](https://www.penguinrandomhouse.com/books/827566/queens-of-an-alien-sun-by-peter-f-hamilton) by [Peter F. Hamilton][PFH]
+* Reading: [The Rouse](https://www.penguinrandomhouse.com/books/554904/the-rouse-by-china-mieville) by [China Miéville][CM]
+
 ## October 2026
 
 ### Fiction
@@ -1512,6 +1522,7 @@ I've tried to list them in reverse chronological order.
 [MAT]: https://openlibrary.org/authors/OL274779A
 [MC]: https://openlibrary.org/authors/OL232173A
 [MEO]: https://www.meganokeefe.com/
+[MJH]: https://openlibrary.org/authors/OL385254A/M._John_Harrison
 [ML]: https://openlibrary.org/authors/OL2736513A/Mur_Lafferty
 [MM]: https://openlibrary.org/authors/OL7905235A/Megha_Majumdar
 [MMI]: https://openlibrary.org/authors/OL7526597A/Martin_MacInnes
